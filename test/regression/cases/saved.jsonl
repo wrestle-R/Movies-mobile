@@ -1,1 +1,3 @@
 {"name":"recover a truncated saved list","kind":"saved","raw":"[{\"id\":1","expected":[]}
+{"name":"handle storage value None","kind":"saved","raw":null,"expected":[]}
+{"name":"handle storage value ''","kind":"saved","raw":"","expected":[]}
