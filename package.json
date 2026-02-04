@@ -10,7 +10,8 @@
     "web": "expo start --web",
     "lint": "expo lint",
     "typecheck": "tsc --noEmit",
-    "build:android:preview": "eas build --profile preview --platform android"
+    "build:android:preview": "eas build --profile preview --platform android",
+    "test:regression": "node --test test/regression/run.cjs"
   },
   "dependencies": {
     "@expo/vector-icons": "^15.1.1",

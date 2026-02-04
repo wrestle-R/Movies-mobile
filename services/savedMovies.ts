@@ -1,13 +1,13 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Movie } from '@/types/movie';
 import { useCallback, useEffect, useState } from 'react';
+import { decodeSavedMovies } from './savedMovieData';
 
 const KEY = 'saved_movies_v1';
 
 async function readSavedMovies() {
   const raw = await AsyncStorage.getItem(KEY);
-  if (!raw) return [] as Movie[];
-  return JSON.parse(raw) as Movie[];
+  return decodeSavedMovies(raw);
 }
 
 async function writeSavedMovies(movies: Movie[]) {
