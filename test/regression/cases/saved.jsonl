@@ -3,3 +3,5 @@
 {"name":"handle storage value ''","kind":"saved","raw":"","expected":[]}
 {"name":"handle storage value 'null'","kind":"saved","raw":"null","expected":[]}
 {"name":"handle storage value '{}'","kind":"saved","raw":"{}","expected":[]}
+{"name":"handle storage value 'false'","kind":"saved","raw":"false","expected":[]}
+{"name":"handle storage value '17'","kind":"saved","raw":"17","expected":[]}
